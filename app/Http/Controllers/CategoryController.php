@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Category;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 
 class CategoryController extends Controller
 {
@@ -36,6 +37,7 @@ class CategoryController extends Controller
         ]);
 
         Category::create([
+            'user_id'=>Auth::id(),
             'name'=> $request->name,
             'description' => $request->description,
         ]);
@@ -48,7 +50,7 @@ class CategoryController extends Controller
     public function show(string $id)
     {
         $category = Category::find($id);
-        return view('categories.edit', [
+        return view('categories.show', [
             'category' => $category,
         ]);
     }

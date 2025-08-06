@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Questrial&family=Satisfy&display=swap');
+
+
+.hero {
+    padding-top: 200px;
+    text-align: center;
+    color: blue;
+    font-family: "Satisfy", sans-serif;
+}
+
+.top-tiny-bar {
+    background-color: blue;
+
+    .nav-link {
+        color: white;
+    }
+}

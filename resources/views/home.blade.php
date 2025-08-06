@@ -1,5 +1,11 @@
 @extends('layout.base')
 
 @section('content')
-    <h1>Home</h1>
+    <style>
+        body {
+            background-image: url(images/gestion.jpg);
+            background-size: cover;
+        }
+    </style>
+    <h1 class="hero">Inventory management application</h1>
 @endsection

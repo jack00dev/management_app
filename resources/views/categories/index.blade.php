@@ -13,7 +13,7 @@
 
     @foreach ($categories as $category)
         <p>
-            <b>Name :</b> {{ $category->name }}<br />
+            <b>Nom :</b> {{ $category->name }}<br />
             <b>Description :</b> {{ $category->description ? $category->description : "Non rempli." }}<br />
             <a href="{{ route('categories.show', $category->id) }}">
                 Détails

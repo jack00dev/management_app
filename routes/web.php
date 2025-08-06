@@ -3,6 +3,7 @@
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\MainController;
+use App\Http\Controllers\ProductController;
 use App\Http\Middleware\GuestMiddleware;
 use Illuminate\Support\Facades\Route;
 
@@ -20,3 +21,4 @@ Route::get('/profile', [MainController::class, 'profile'])->name('profile')->mid
 Route::get('/logout', [AuthController::class, 'logout'])->name('logout');
 
 Route::resource('categories', CategoryController::class)->middleware('auth');
+Route::resource('products', ProductController::class)->middleware('auth');
